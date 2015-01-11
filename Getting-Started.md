@@ -11,4 +11,6 @@ Launch Configuration Dialog:
 
 ![Launch Configuration](https://raw.githubusercontent.com/ChristianPSchenk/JRTrace/master/de.schenk.jrtrace.help/html/pics/launch1.png)
 
+Example Screenshot of an active tracing Session:
 
+![Active Session](https://raw.githubusercontent.com/ChristianPSchenk/JRTrace/master/de.schenk.jrtrace.help/html/pics/activeSession.png)
