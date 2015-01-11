@@ -1,11 +1,8 @@
 # Prerequisites
-
 * Oracle JDK 1.7.x or JDK 1.8.x (JRE is also possible, but attaching to running JVMs will not work with the JRE)
 * Eclipse Kepler or Luna for Java Developers
 * Download the latest JRTrace Release zip to your local disc
-
 # Installation
-
 * Ensure that Eclipse uses the JDK: Open the eclipse.ini file (in the same folder as eclipse.exe) and specify the location of your javaw.exe by adding two lines just before "-vmargs": 
 {{{
                  -vm
