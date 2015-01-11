@@ -8,4 +8,5 @@
                  -vm
                  <absolute-path-to-your-javaw.exe>
 }}}
+
 ** Add and install the JRTrace feature via Help > Install New Software
