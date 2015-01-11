@@ -6,3 +6,9 @@ The short story is:
 * Run the launch configuration to connect to your target application (for the default example the target application should be an Eclipse RCP application).
 * Check the JRTrace Console: all output from your application will be redirected to the console. If you add a new file now in your target RCP, you should see the IResourceChangeListeners print a short message.
 
+Launch Configuration Dialog:
+
+
+![Launch Configuration](https://raw.githubusercontent.com/ChristianPSchenk/JRTrace/master/de.schenk.jrtrace.help/html/pics/launch1.png)
+
+
