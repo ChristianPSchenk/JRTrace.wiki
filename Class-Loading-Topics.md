@@ -39,5 +39,14 @@ So assume you want to collect the names of all `IResourceChangeListeners` in an 
 
 JRTrace will now try to find the class specified in `classloadername` and use its classloader for the injected code. Therefore it is ensured that there is exactly one JRTrace Java class for this code and static fields may be used.
 
+Another approach to solve the same problem is to use a helper class like this:
+    
+    @XClass(classloaderpolicy=XClassLoaderPolicy.BOOT)
+    public class ResourceChangeListenerCollector {
+    	static List<String> list=new ArrayList<String>();
+    	public static void add(String name) {
+    		list.add(name);		
+    	}
+    }
 
     
