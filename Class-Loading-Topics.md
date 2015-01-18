@@ -49,4 +49,11 @@ Another approach to solve the same problem is to use a helper class like this:
     	}
     }
 
-    
+This is basically a plain class that is not intended for injection but for use by other injected classes. But why is the `classloaderpolicy` attribute required? All classes without the `@XClass` annotation will be loaded by the same classloader as the classes that use it. Since this class is intended to be used by the above `SampleHelperLib` with `TARGET` policy, again we would end up with a lot of different Java classes, one for each classloader.  
+
+Specifiying `BOOT` as classloaderpolicy effectively tells JRTrace to use the boot classloader for this class and we will end up with one `Class<?>` only.
+
+Bottom Line: the classloaderpolicy adds a lot of possilities. But be careful! You can image that it is easy to end up with `NoClassDefFound` or similar exceptions. JRTrace doesn't validate up-front if the chosen classloaderpolicy makes sense and it cannot validate up-front if all the classes that were there at compile time are really available in the target system at runtime.
+
+
+   
