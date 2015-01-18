@@ -1,0 +1,33 @@
+JRTrace default is to put all injected code into the bootclasspath. This works fine for most/many cases. This example prints the current stack and inspects the first argument of the Eclipse 'IResourceChangeListeners'. The first argument of the listeners is injected into the first parameter as 'Object':
+
+
+    @XClass (classes="org.eclipse.core.resources.IResourceChangeListener",derived=true)
+    public class SampleHelperLib extends HelperLib
+    {
+    	@XMethod(names="resourceChanged")
+    	public void showHelp(@XParam(n=1) Object e)
+    	{		
+    		traceStack(3);
+    		inspect(e,3);
+    	}
+    }
+
+However this restricts the injected code to the classes that are on the bootclasspath and sometimes it is useful or required to use classes of the target system. For example it can be quite an effort to determine if this 'IResourceChangeEvent' represents a non-empty Problemmarker change event if you cannot use the Eclipse APIs.
+
+In JRTrace other classloaders can be used by specifying the 'classloaderpolicy' attribute on the 'XClass' annotation:
+
+    @XClass (classes="org.eclipse.core.resources.IResourceChangeListener",derived=true,
+                            classloaderpolicy=XClassLoaderPolicy.TARGET)
+    public class SampleHelperLib extends HelperLib
+    {
+    	@XMethod(names="resourceChanged")
+    	public void showHelp(@XParam(n=1) IResourceChangeEvent e)
+    	{		
+    		traceStack(3);
+    		if((e.findMarkerDeltas(IMarker.PROBLEM, true).length>0)) System.out.println("A marker delta...");
+    	}
+    }
+
+In this example the injected code uses the policy 'TARGET'. Basically that means, that the injected code will have access to the same classes as the class into which it was injected. To compile such a class of course you need to make all those classes available to your JRTrace project as well. You can do that easily by converting the JRTrace project into a plugin project and adding the 'org.eclipse.core.resources' plugin to your dependencies.
+
+    
