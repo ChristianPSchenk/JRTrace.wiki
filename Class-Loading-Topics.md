@@ -53,7 +53,7 @@ This is basically a plain class that is not intended for injection but for use b
 
 Specifiying `BOOT` as classloaderpolicy effectively tells JRTrace to use the boot classloader for this class and we will end up with one `Class<?>` only.
 
-Bottom Line: the classloaderpolicy adds a lot of possilities. But be careful! You can image that it is easy to end up with `NoClassDefFound` or similar exceptions. JRTrace doesn't validate up-front if the chosen classloaderpolicy makes sense and it cannot validate up-front if all the classes that were there at compile time are really available in the target system at runtime.
+Bottom Line: the classloaderpolicy adds a lot of possilities. But be careful! You can imagine that it is easy to end up with `NoClassDefFound` or similar exceptions. JRTrace doesn't validate up-front if the chosen classloaderpolicy makes sense and it cannot validate up-front if all the classes that were there at compile time are really available in the target system at runtime.
 
 
    
