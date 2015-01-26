@@ -12,7 +12,7 @@ The main objective is to provide an easy-to-use solution to inject tracing code 
 
 ## Similar Projects
 
-In case you are looking for other (more mature solutions): There are two other projects that provide similar functionality without any Eclipse integration which can be a pro or con depending on what you do: 
+In case you are looking for other (more mature) solutions: There are two other projects that provide similar functionality without any Eclipse integration which can be a pro or con depending on what you do: 
 
 * [BTrace](https://kenai.com/projects/btrace): BTrace also uses annotated Java Files to inject tracing code. There is also an integration with JVisualVM.
 * [Byteman](http://byteman.jboss.org/): Byteman (from the JBoss Community) uses simple "rule" scripts to inject tracing code.
