@@ -6,4 +6,4 @@
 ** Ensure that Eclipse uses the JDK: Open the eclipse.ini file (in the same folder as eclipse.exe) and specify the location of your javaw.exe by adding two lines just before "-vmargs": \\
                  //-vm//\\
                  //<absolute-path-to-your-javaw.exe>//
-** Run Eclipse and add and install the JRTrace feature via Help > Install New Software: 
+** Run Eclipse and add and install the JRTrace feature via Help > Install New Software.
