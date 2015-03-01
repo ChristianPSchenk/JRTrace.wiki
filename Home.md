@@ -5,8 +5,17 @@ The JRTrace project basically provides an update site for installation into Ecli
 * [Getting Started](https://github.com/ChristianPSchenk/JRTrace/wiki/Getting-Started)
 * [How to Develop](https://github.com/ChristianPSchenk/JRTrace/wiki/How-to-Develop)
 
-The main objective is to provide an easy-to-use solution to inject tracing code into Java applications. 
+The main objective is to provide an easy-to-use solution to inject tracing code into Java applications when you have the source code, but
 
+* It is difficult to redeploy or restart the application
+* It is difficult to add extra java parameters (e.g. for attaching a debugger or the Flight recorder)
+* There are different versions that all need to be tested and each version has slightly different code (and it is required to obtain and modify the code to inject tracing code)
+
+
+## Known Limitations
+
+* JRTrace is realized using the InvokeDynamic feature of Java 7. This will trigger some java code to be executed whenever an insertion location is hit (binding of call site to actual JRTrace code). Therefore all core java classes that are required to realize this feature cannot be instrumented, since this would lead to a stack overflow. These classes are for example: java.lang.Object, java.lang.invoke.*, java.lang.reflect.*, java.util.ArrayList and java.util.HashMap, java.lang.String, java.lang.Integer, java.lang.Byte and a few more. 
+* The same holds for the inserted code: if the inserted JRTrace code makes use of some core java classes, of course it is a bad idea to instrument these core classes with this code for the same reason as stated above.
 ## Advanced Topics
 
 * [Class Loading Topics](https://github.com/ChristianPSchenk/JRTrace/wiki/Class-Loading-Topics)
