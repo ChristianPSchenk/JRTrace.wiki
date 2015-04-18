@@ -20,13 +20,9 @@ All heavy-load tests are part of the "HeavyLoadTests" test suite. Run this test 
 
 Important: make sure to include all JRTrace plugins into the launch.
 
-# How to Create the Update Site
+# Maven Build
 
-- update the version number of all changes plugins
-- update the version numbers of the features and include the updated plugins
-- include the updated features into the site.xml update site.
-- Build the update site.
+- use maven install on the POM.XML in the JRTrace project. It will build all plugins, execute the non-heavyload tests and create the update site.
 
-- IMPORTANT: manually remove "tools.jar" from the updatesite using a standard zip tool before publishing it.
 
 
