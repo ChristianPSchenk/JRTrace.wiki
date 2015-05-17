@@ -3,7 +3,7 @@
 Currently JRTrace development is set-up manually. The following steps assume that you are familiar with Eclipse.
 
 - Get a JDK from Oracle (minimum JDK 7)
-- Get Eclipse Luna SR2 (for RCP and RAP developers)
+- Get Eclipse Luna or later
 - Run Eclipse
 - Clone the Github JRTrace repository using the eGit Team menu
 - Now the project will have a lot of errors. To fix these: get the tools.jar file from the lib directory of the JDK installation. Copy this file into the plugin de.schenk.toolsjar into the lib folder.
