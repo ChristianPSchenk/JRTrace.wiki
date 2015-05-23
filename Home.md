@@ -11,6 +11,7 @@ The main objective is to provide an easy-to-use solution to inject tracing code 
 * It is difficult to redeploy or restart the application
 * It is difficult to add extra java parameters (e.g. for attaching a debugger or the Flight recorder)
 * There are different versions that all need to be tested and each version has slightly different code (and it is required to obtain and modify the code to inject tracing code)
+
 ## Supported Platform
 
 * Oracle JVM only.
