@@ -19,7 +19,7 @@ The main objective is to provide an easy-to-use solution to inject tracing code 
 * Tested also on Ubuntu, 64bit.
 * Should run on 32 bit Win and Ubuntu as well but is not tested.
 
-The project was developed with a focus on Eclipse/oSGI applications. It definitely works for plain Java, but is not really tested for more complex environments (Application Servers in particular).
+The project was developed with a focus on Eclipse/OSGi applications. It definitely works for plain Java, but is not really tested for more complex environments (Application Servers in particular).
 
 ## Known Limitations
 
