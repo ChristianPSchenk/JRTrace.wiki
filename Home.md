@@ -19,6 +19,8 @@ The main objective is to provide an easy-to-use solution to inject tracing code 
 * Tested also on Ubuntu, 64bit.
 * Should run on 32 bit Win and Ubuntu as well but is not tested.
 
+The project was developed with a focus on Eclipse/oSGI applications. It definitely works for plain Java, but is not really tested for more complex environments (Application Servers in particular).
+
 ## Known Limitations
 
 * JRTrace is realized using the InvokeDynamic feature of Java 7. This will trigger some java code to be executed whenever an insertion location is hit (binding of call site to actual JRTrace code). Therefore all core java classes that are required to realize this feature cannot be instrumented, since this would lead to a stack overflow. These classes are for example: java.lang.Object, java.lang.invoke.*, java.lang.reflect.*, java.util.ArrayList and java.util.HashMap, java.lang.String, java.lang.Integer, java.lang.Byte and a few more. 
