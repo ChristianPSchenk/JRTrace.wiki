@@ -15,9 +15,9 @@ The main objective is to provide an easy-to-use solution to inject tracing code 
 ## Supported Platform
 
 * Oracle JVM only.
-* Developed on Win32, 64bit.
+* Developed on Windows, 64bit.
 * Tested also on Ubuntu, 64bit.
-* Should run on 32bit Win and Ubuntu as well but is not tested.
+* Should run on 32 bit Win and Ubuntu as well but is not tested.
 
 ## Known Limitations
 
@@ -34,7 +34,7 @@ JRTrace allows to use the classes from the target application by hooking into th
 In case you are looking for other (more mature) solutions: There are two other projects that provide similar functionality without any Eclipse integration which can be a pro or con depending on what you do: 
 
 * [BTrace](https://kenai.com/projects/btrace): BTrace also uses annotated Java Files to inject tracing code. There is also an integration with JVisualVM.
-* [Byteman](http://byteman.jboss.org/): Byteman (from the JBoss Community) uses simple "rule" scripts to inject tracing code.
+* [Byteman](http://byteman.jboss.org/): Byteman (from the JBoss Community) uses "rule" scripts to inject tracing code.
 
 
 
