@@ -1,16 +1,18 @@
 ## Introduction
 
-The JRTrace project basically provides an update site for installation into Eclipse:
 * [Prerequisites and Installation](https://github.com/ChristianPSchenk/JRTrace/wiki/Prerequisites-and-Installation)
 * [Getting Started](https://github.com/ChristianPSchenk/JRTrace/wiki/Getting-Started)
 * [Build your own JRTrace Applications](https://github.com/ChristianPSchenk/JRTrace/wiki/Build-Your-Own-JRTrace-Application)
 * [How to Develop JRTrace](https://github.com/ChristianPSchenk/JRTrace/wiki/How-to-Develop-JRTrace)
 
-The main objective is to provide an easy-to-use solution to inject tracing code into Java applications when you have the source code, but
+The JRTrace project provides a JVM tracing tool for use in the Eclipse development environment.
+The main objective of JRTrace is to provide an easy-to-use solution to inject tracing code into Java applications when you have the source code, but
 
 * It is difficult to redeploy or restart the application
 * It is difficult to add extra java parameters (e.g. for attaching a debugger or the Flight recorder)
 * There are different versions that all need to be tested and each version has slightly different code (and it is required to obtain and modify the code to inject tracing code)
+
+
 
 ## Supported Platform
 
