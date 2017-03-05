@@ -16,7 +16,7 @@ The main objective of JRTrace is to provide an easy-to-use solution to inject tr
 
 ## Supported Platform
 
-* Oracle JVM only.
+* Oracle JVM only (8+9, 7: use version 0.99)
 * Developed on Windows, 64bit.
 * Tested also on Ubuntu, 64bit.
 * Should run on 32 bit Win and Ubuntu as well but is not tested.
